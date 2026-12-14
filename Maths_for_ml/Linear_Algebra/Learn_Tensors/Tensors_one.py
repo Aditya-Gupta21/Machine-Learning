@@ -1,12 +1,11 @@
 # importing library 
-import numpy as np
+import numpy as np 
 import pandas as pd 
 
-# printing of the tensors 
-a = np.array(4)   # here 4 is the tenor 
+# Making of the 1D tensors 
 
-print(a)
+arr = np.array([1,2,3,4,5,6])
 
-print(a.ndim)   # it is use to find the dimensions of the array 
+print(arr)   # print the 1D tensors 
 
-
+print(arr.ndim)  # print the dimensions of the tensors 
